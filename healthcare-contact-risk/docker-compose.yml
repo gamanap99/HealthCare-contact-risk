@@ -1,0 +1,12 @@
+services:
+  api:
+    build: ./docker
+    environment:
+      - API_KEY=${API_KEY:-dev-local}
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+      - MODEL_DIR=${MODEL_DIR:-./model_artifacts}
+      - DATA_ROOT=${DATA_ROOT:-./data}
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./:/app

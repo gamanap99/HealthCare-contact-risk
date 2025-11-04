@@ -1,0 +1,4 @@
+{"customer_id":"C1","timestamp":"2025-01-01T10:00:00Z","transcript":"bill high","intent":"billing","sentiment":-0.2}
+{"customer_id":"C1","timestamp":"2025-01-02T11:00:00Z","transcript":"appeal","intent":"appeal_escalation","sentiment":-0.6}
+{"customer_id":"C2","timestamp":"2025-01-03T12:00:00Z","transcript":"coverage question","intent":"coverage","sentiment":0.3}
+{"customer_id":"C2","timestamp":"2025-01-04T13:00:00Z","transcript":"claim status","intent":"claim_status","sentiment":0.0}
